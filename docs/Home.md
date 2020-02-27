@@ -28,7 +28,7 @@ The container does not contain any credentials, they must be provided at deploym
 
 ### Installation
 
-See [`Installing the dependancies`](./docs/Install.md)
+See [`Installing the dependancies`](./Install)
 
 
 ### Configuration
